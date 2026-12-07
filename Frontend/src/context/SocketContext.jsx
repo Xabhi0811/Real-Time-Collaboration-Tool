@@ -40,6 +40,7 @@ export const SocketProvider = ({ children }) => {
       if (socketInstance) socketInstance.disconnect();
     };
   }, []);
+  
 
   return (
     <SocketContext.Provider value={socket}>
