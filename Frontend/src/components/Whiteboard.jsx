@@ -26,6 +26,7 @@ const Whiteboard = ({ whiteboardId, initialElements }) => {
       }));
     });
 
+    
     return () => {
       socket.off('wb-update');
       socket.off('user-cursor');
